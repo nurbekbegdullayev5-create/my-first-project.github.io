@@ -1,0 +1,90 @@
+index.html
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Менің медиа сайтым</title>
+<meta name="description" content="Видео және аудио бар тегін сайт">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  font-size: 28px;
+  background: rgba(0,0,0,0.3);
+}
+
+.container {
+  padding: 20px;
+}
+
+iframe {
+  max-width: 90%;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+audio {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  background: orange;
+  color: black;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: yellow;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>🎧 Менің медиа сайтым</header>
+
+<div class="container">
+
+<h2>🎥 YouTube видео</h2>
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+allowfullscreen>
+</iframe>
+
+<h2>🔊 Аудио</h2>
+
+<audio controls>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<br><br>
+
+<button onclick="showMessage()">Бас мені</button>
+
+<p id="text"></p>
+
+</div>
+
+<script>
+function showMessage() {
+  document.getElementById("text").innerHTML = "🔥 Сайт жұмыс істеп тұр!";
+}
+</script>
+
+</body>
+</html>
